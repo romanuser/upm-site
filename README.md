@@ -11,3 +11,6 @@ Nada aqui precisa ser baixado à mão: o launcher confere e instala sozinho.
 - **DragonOgryff** (dragão no lugar do testrálio), de **Zurrye**: https://www.nexusmods.com/hogwartslegacy/mods/449 — usado e distribuído no UPM com a autorização do autor.
 
 O código do servidor fica em outro repositório (privado).
+
+## Launcher UPM
+`launcher/UPM-Launcher.exe`: o launcher do servidor (Windows). Ele lê a lista de mods na API do UPM e baixa daqui, conferindo o SHA-256.
